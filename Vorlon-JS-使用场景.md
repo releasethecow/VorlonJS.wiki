@@ -42,7 +42,7 @@ https://github.com/MicrosoftDX/Vorlonjs
 * 如上配置 `"default"`可以进行修改 e.g. `"hello"` 你将可以通过查看不同的dashboard地址区分不同页面进行 debug `http://localhost:1337/dashboard/hello`
 其他细节不在这里啰嗦了，可以查看官网介绍 http://vorlonjs.com/documentation/#vorlonjs-client-advanced-topics
 
-# 3. 不同debug工具间的对比
+# 3. 不同debug工具使用场景
 好了，到了重点，在前端技术百花齐放，各种新技术迸发的年代，调试工具哪家强？
 
 在这里只讨论关于web前端的调试，如有涉及到其他场景再另外陈述。
@@ -59,11 +59,24 @@ https://github.com/MicrosoftDX/Vorlonjs
 ## 3.4 远程调试
 vorlon：终于轮到我了。
 
-`无论是游戏控制台，还是移动设备，甚或是一个接入物联网的冰箱，你都可以远程连接至多50台设备并在这些设备中执行JavaScript代码。开发团队可以一起调试——每个人都可以编写代码，结果对所有人可见。———— Catuhe`
+> 无论是游戏控制台，还是移动设备，甚或是一个接入物联网的冰箱，你都可以远程连接至多50台设备并在这些设备中执行JavaScript代码。开发团队可以一起调试——每个人都可以编写代码，结果对所有人可见。———— Catuhe
 
 Vorlon.js有三个核心插件：[控制台](http://vorlonjs.com/documentation/#console)、[DOM检查器](http://vorlonjs.com/documentation/#dom-explorer)、[Modernizr](http://vorlonjs.com/documentation/#modernizr)。控制台将控制台信息从客户端传递到控制面板，可在上面进行调试。所有使用console.log()、console.warn()或者console.error()记录的信息都将在控制面板上呈现。
 
 * 不得不提一下 Modernizr，他本身是一个开源JS库，可以检测当前浏览器(移动设备)是否支持CSS3的特性，比如 @font-face、border-radius、 border-image、box-shadow、rgba() 等。在vorlon中，点击dashboard下的Modernizr，就可以很直观地查看。
 
+# 4. Vorlon 优缺
+## 亮点
+vorlon解决方案最大亮点在于跨平台远程调试，通过js方案解决不同平台之间调试的鸿沟造成程序猿们的痛点。
+dashboard 可配置，安装插件。[可配置界面与插件安装](http://vorlonjs.com/documentation/#vorlonjs-server-advanced-topics)
+## 不尽人意
+经过对 iOS，android的调试评测，发现有一些新痛点。
+慢：毕竟是通过网络远程调试，在复杂dom扫描下打开html节点速度上相当乏力(特别是chrome,打不开节点loading状态比较常见)
+
+`注：测试用的是Safari & chrome，Mac mini & mbp`
+
+
 # 4. 总结
-//TODO
+上述。
+vorlon确实是一个不错的调试工具，不分场景与设备，支持远程调试，是比较通用的前端调试解决方案。
+但是在使用体验上，暂不尽如人意。比较推荐解决调试iOS设备debug问题。
