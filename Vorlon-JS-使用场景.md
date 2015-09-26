@@ -16,7 +16,8 @@ https://github.com/MicrosoftDX/Vorlonjs
 
 ## 优势 跨平台
 无论是web应用，android，iOS下各种html场景下，只要嵌入一行js，你就可以实现远程调试的梦想
-![你的梦想是什么－汪峰](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp-WUrzvKbjbQyb56m-GNitYi3ocpr8RkEYzCYSKi4J-MIkea6C_NMW-s)
+
+![你的梦想是什么](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp-WUrzvKbjbQyb56m-GNitYi3ocpr8RkEYzCYSKi4J-MIkea6C_NMW-s)
 ## 安装
 * 你可以到git上下载源码，或者使用提供 npm 安装：`$ npm i -g vorlon`
 * 运行服务：`$ vorlon`
@@ -47,16 +48,22 @@ https://github.com/MicrosoftDX/Vorlonjs
 在这里只讨论关于web前端的调试，如有涉及到其他场景再另外陈述。
 
 ## 3.1 Web应用
-我们有 chrome，有firefox firebug！安装简单，身怀绝技！
+我们有 chrome，有firefox firebug！安装简单，身怀绝技！随时，随地，随便测！
 
 ## 3.2 Android
-我们有 chrome
+我们有 chrome插件！ 调试模式下 `chrome://inspect/#devices` 舍我其谁！
 
 ## 3.3 iOS
-//TODO
+我们有 Safari 开发模式！虽然我打开很麻烦，先要连接上设备(or 虚拟机)，不是mac基本上很难用，并且看不到首页加载log。。。
 
 ## 3.4 远程调试
-//TODO
+vorlon：终于轮到我了。
+
+`无论是游戏控制台，还是移动设备，甚或是一个接入物联网的冰箱，你都可以远程连接至多50台设备并在这些设备中执行JavaScript代码。开发团队可以一起调试——每个人都可以编写代码，结果对所有人可见。———— Catuhe`
+
+Vorlon.js有三个核心插件：[控制台](http://vorlonjs.com/documentation/#console)、[DOM检查器](http://vorlonjs.com/documentation/#dom-explorer)、[Modernizr](http://vorlonjs.com/documentation/#modernizr)。控制台将控制台信息从客户端传递到控制面板，可在上面进行调试。所有使用console.log()、console.warn()或者console.error()记录的信息都将在控制面板上呈现。
+
+* 不得不提一下 Modernizr，他本身是一个开源JS库，可以检测当前浏览器(移动设备)是否支持CSS3的特性，比如 @font-face、border-radius、 border-image、box-shadow、rgba() 等。在vorlon中，点击dashboard下的Modernizr，就可以很直观地查看。
 
 # 4. 总结
 //TODO
