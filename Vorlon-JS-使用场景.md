@@ -55,9 +55,12 @@ https://github.com/MicrosoftDX/Vorlonjs
 
 ## 3.2 Android
 我们有 chrome插件！ 调试模式下 `chrome://inspect/#devices` 舍我其谁！
+嗯？看不了吗？我说，你为什么不打个开发包？
 
 ## 3.3 iOS
-我们有 Safari 开发模式！虽然我打开很麻烦，先要连接上设备(or 虚拟机)，不是mac基本上很难用，并且看不到首页加载log。。。
+我们有 Safari 开发模式！
+呃...虽然我打开很麻烦，但先要连接上设备(or 虚拟机)，什么？你没mac玩什么iOS开发？
+不是mac基本上很难用，并且看不到首页加载log。。。
 
 ## 3.4 远程调试
 vorlon：终于轮到我了。
@@ -70,13 +73,14 @@ Vorlon.js有三个核心插件：[控制台](http://vorlonjs.com/documentation/#
 
 # 4. Vorlon 优缺
 ## 亮点
-vorlon解决方案最大亮点在于跨平台远程调试，通过js方案解决不同平台之间调试的鸿沟造成程序猿们的痛点。
-dashboard 可配置，安装插件。[可配置界面与插件安装](http://vorlonjs.com/documentation/#vorlonjs-server-advanced-topics)
+* vorlon解决方案最大亮点在于跨平台远程调试，通过js方案解决不同平台之间调试的鸿沟造成程序猿们的痛点。
+* dashboard 可配置，安装插件。[可配置界面与插件安装](http://vorlonjs.com/documentation/#vorlonjs-server-advanced-topics)
+* 非开发包(e.g. android apk)依然能调试
 ## 不尽人意
 经过对 iOS，android的调试评测，发现有一些新痛点。
 慢：毕竟是通过网络远程调试，在复杂dom扫描下打开html节点速度上相当乏力(特别是chrome,打不开节点loading状态比较常见)
 
-`注：测试用的是Safari & chrome，Mac mini & mbp`
+`注：测试用的是Safari & chrome，Mac mini & mbp，设备有限请海涵`
 
 
 # 4. 总结
