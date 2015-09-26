@@ -6,6 +6,7 @@ Vorlon JS
 按规矩在这里扯一下：它的创造者David Catuhe在MSDN博客文章中说：“它是一个小型web服务器，你可以在本地机器上运行，也可以架设到服务器上供团队访问，它提供了一套Vorlon.js的控制面板，可以显示所有正在连接的设备”。
 
 Vorlon.js取名自电视节目Babylon 5中的一个古老外星种族，它由Node.js和Socket.IO驱动开发，具有平台无关性。
+
 ## 官网介绍：
 http://vorlonjs.com/documentation/#introduction
 ## Git：
@@ -41,13 +42,15 @@ https://github.com/MicrosoftDX/Vorlonjs
 其他细节不在这里啰嗦了，可以查看官网介绍 http://vorlonjs.com/documentation/#vorlonjs-client-advanced-topics
 
 # 3. 不同debug工具间的对比
-//TODO
+好了，到了重点，在前端技术百花齐放，各种新技术迸发的年代，调试工具哪家强？
 
-## 3.1 Web
-//TODO
+在这里只讨论关于web前端的调试，如有涉及到其他场景再另外陈述。
+
+## 3.1 Web应用
+我们有 chrome，有firefox firebug！安装简单，身怀绝技！
 
 ## 3.2 Android
-//TODO
+我们有 chrome
 
 ## 3.3 iOS
 //TODO
