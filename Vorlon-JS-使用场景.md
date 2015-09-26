@@ -77,9 +77,10 @@ Vorlon.js有三个核心插件：[控制台](http://vorlonjs.com/documentation/#
 * vorlon解决方案最大亮点在于跨平台远程调试，通过js方案解决不同平台之间调试的鸿沟造成程序猿们的痛点。
 * dashboard 可配置，安装插件。[可配置界面与插件安装](http://vorlonjs.com/documentation/#vorlonjs-server-advanced-topics)
 * 非开发包(e.g. android apk)依然能调试
+
 ## 不尽人意
 经过对 iOS，android的调试评测，发现有一些新痛点。
-慢：毕竟是通过网络远程调试，在复杂dom扫描下打开html节点速度上相当乏力(特别是chrome,打不开节点loading状态比较常见)
+* 慢：毕竟是通过网络远程调试，在复杂dom扫描下打开html节点速度上相当乏力(特别是chrome,打不开节点loading状态比较常见)
 
 `注：测试用的是Safari & chrome，Mac mini & mbp，设备有限请海涵`
 
