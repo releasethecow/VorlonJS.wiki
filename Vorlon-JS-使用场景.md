@@ -35,11 +35,14 @@ https://github.com/MicrosoftDX/Vorlonjs
 2. 打开页面 `http://localhost:1337/dashboard/default` ，并刷新你需要调试的页面，查看右面 CLIENT LIST 将出现你调试的一项，点击就可以进行调试了
 
 当然，你可以有更多的配置去完善你的工程调试：
-1. 修改注入代码：
+* 修改注入代码：
 `<script src="http://localhost:1337/vorlon.autostartdisabled.js"></script>`
+
 你将发现 dashboard 的 CLIENT LIST 没能找到你的页面，你需要配置多一行script：
 `VORLON.Core.StartClientSide("http://localhost:1337", "default");`
+
 * 如上配置 `"default"`可以进行修改 e.g. `"hello"` 你将可以通过查看不同的dashboard地址区分不同页面进行 debug `http://localhost:1337/dashboard/hello`
+
 其他细节不在这里啰嗦了，可以查看官网介绍 http://vorlonjs.com/documentation/#vorlonjs-client-advanced-topics
 
 # 3. 不同debug工具使用场景
