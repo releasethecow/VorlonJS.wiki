@@ -26,13 +26,14 @@ https://github.com/MicrosoftDX/Vorlonjs
 恭喜你，已经安装并运行服务了！
 
 ## 调试你的本地项目
-第一次使用(好紧张)vorlon调试
-1. 在你的页面当中注入：
+第一次使用vorlon调试 (好紧张)
+
+### 在你的页面当中注入：
 `<script src="http://localhost:1337/vorlon.js"></script>`
 
-* 当然，如果你是实用移动设备，或者远程调试，请把localhost修改为对应的IP：`http://{host}:1337`
+* 当然，如果你是实用移动设备，或者远程调试，请把localhost修改为对应的IP：`http://{host2}:1337`
 
-2. 打开页面 `http://localhost:1337/dashboard/default` ，并刷新你需要调试的页面，查看右面 CLIENT LIST 将出现你调试的一项，点击就可以进行调试了
+### 打开页面 `http://localhost:1337/dashboard/default` ，并刷新你需要调试的页面，查看右面 CLIENT LIST 将出现你调试的一项，点击就可以进行调试了
 
 当然，你可以有更多的配置去完善你的工程调试：
 * 修改注入代码：
