@@ -12,7 +12,17 @@ http://vorlonjs.com/documentation/#introduction
 https://github.com/MicrosoftDX/Vorlonjs
 
 # 2. 实用场景
-各种web页面调试
+## 安装
+你可以到git上下载源码
+同时提供 npm 安装：$ npm i -g vorlon
+运行服务：vorlon
+打开控制面板：http://localhost:1337
+
+恭喜你，已经安装并运行服务了！(没权限记得sudo一下)
+
+## 调试你的本地项目
+第一次使用(好紧张)
+
 
 # 3. 不同debug工具间的对比
 //TODO
