@@ -14,19 +14,31 @@ https://github.com/MicrosoftDX/Vorlonjs
 # 2. 实用场景
 
 ## 优势 跨平台
-无论是web应用，android，iOS，只要嵌入一行js，你就可以实现远程调试的梦想
+无论是web应用，android，iOS下各种html场景下，只要嵌入一行js，你就可以实现远程调试的梦想
 ![你的梦想是什么－汪峰](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp-WUrzvKbjbQyb56m-GNitYi3ocpr8RkEYzCYSKi4J-MIkea6C_NMW-s)
 ## 安装
-你可以到git上下载源码
-同时提供 npm 安装：$ npm i -g vorlon
-运行服务：vorlon
-打开控制面板：http://localhost:1337
+* 你可以到git上下载源码，或者使用提供 npm 安装：`$ npm i -g vorlon`
+* 运行服务：`$ vorlon`
+* 打开控制面板：`http://localhost:1337`
 
-恭喜你，已经安装并运行服务了！(没权限记得sudo一下)
+恭喜你，已经安装并运行服务了！
 
 ## 调试你的本地项目
-第一次使用(好紧张)
+第一次使用(好紧张)vorlon调试
+1. 在你的页面当中注入：
+`<script src="http://localhost:1337/vorlon.js"></script>`
 
+* 当然，如果你是实用移动设备，或者远程调试，请把localhost修改为对应的IP：`http://{host}:1337`
+
+2. 打开页面 `http://localhost:1337/dashboard/default` ，并刷新你需要调试的页面，查看右面 CLIENT LIST 将出现你调试的一项，点击就可以进行调试了
+
+当然，你可以有更多的配置去完善你的工程调试：
+1. 修改注入代码：
+`<script src="http://localhost:1337/vorlon.autostartdisabled.js"></script>`
+你将发现 dashboard 的 CLIENT LIST 没能找到你的页面，你需要配置多一行script：
+`VORLON.Core.StartClientSide("http://localhost:1337", "default");`
+* 如上配置 `"default"`可以进行修改 e.g. `"hello"` 你将可以通过查看不同的dashboard地址区分不同页面进行 debug `http://localhost:1337/dashboard/hello`
+其他细节不在这里啰嗦了，可以查看官网介绍 http://vorlonjs.com/documentation/#vorlonjs-client-advanced-topics
 
 # 3. 不同debug工具间的对比
 //TODO
