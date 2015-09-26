@@ -12,6 +12,10 @@ http://vorlonjs.com/documentation/#introduction
 https://github.com/MicrosoftDX/Vorlonjs
 
 # 2. 实用场景
+
+## 优势 跨平台
+无论是web应用，android，iOS，只要嵌入一行js，你就可以实现远程调试的梦想
+![你的梦想是什么－汪峰](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp-WUrzvKbjbQyb56m-GNitYi3ocpr8RkEYzCYSKi4J-MIkea6C_NMW-s)
 ## 安装
 你可以到git上下载源码
 同时提供 npm 安装：$ npm i -g vorlon
